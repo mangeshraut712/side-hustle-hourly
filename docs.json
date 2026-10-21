@@ -1,0 +1,16 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "side-hustle-hourly",
+  "description": "A terminal calculator for what a side gig actually pays per hour once the platform takes its cut, the job costs come out, and the unpaid hours around ",
+  "sidebar": [
+    {
+      "group": "Guide",
+      "pages": [
+        {
+          "title": "Overview",
+          "href": "/"
+        }
+      ]
+    }
+  ]
+}
