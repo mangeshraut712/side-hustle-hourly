@@ -1,0 +1,8 @@
+{
+  "name": "side-hustle-hourly",
+  "version": "0.1.0",
+  "description": "True hourly rate math for side gigs: net cash after platform cuts and costs over real hours",
+  "license": "MIT",
+  "repository": "https://github.com/scrapertweeter3-prog/side-hustle-hourly",
+  "homepage": "https://extrahustles.com"
+}
