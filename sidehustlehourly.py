@@ -97,7 +97,7 @@ def main():
             print(f"Alt gig true rate     {out['alt_true_hourly']:>9.2f}")
             print(f"Winner: Gig {out['winner']}, by ${out['gap_per_hour']:.2f}/hr")
 
-    sys.exit(cmp_exit if not args.json else 0)
+    sys.exit(cmp_exit)
 
 
 if __name__ == "__main__":

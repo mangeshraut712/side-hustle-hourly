@@ -44,7 +44,7 @@ Winner: Gig A, by $3.75/hr
 ```
 
 Exit code 1 when the first gig loses the comparison, so a script can gate
-it. `--json` for machine output.
+it. This status also applies to `--json` machine output.
 
 ## Honest limits
 
